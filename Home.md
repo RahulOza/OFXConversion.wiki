@@ -1,1 +1,1 @@
-Welcome to the PdfToOfx wiki!
+Welcome to the OfXConversion wiki!
